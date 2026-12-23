@@ -13,7 +13,7 @@ considered and then released this name for its own project).
 "Prince of Braille" was briefly considered as a name for the REXPaint-extended
 sprite editor project before that editor was named Relief Paint instead — this
 name was reserved specifically for this game. Keep the two projects clearly
-separate in code, repos, and any outreach.
+separate in code and repos.
 
 ## Premise
 
@@ -87,17 +87,6 @@ Built directly from the original Apple II assembly source, movement faithful
 to Mechner's rotoscoping. This isn't just a game port — it's a legitimate
 piece of game preservation history, done with real understanding of how the
 original was constructed rather than guessed from playing the finished game.
-
-## Outreach — Jordan Mechner
-
-Not a permission request — the source is already public. A courtesy: telling
-him what's being built and why. He's active, thoughtful, and known to be
-genuinely interested in what people do with his work. Reasonable expectation
-he'd find this project appealing given how directly it honours the original
-construction method rather than just skinning a clone.
-
-(Cross-reference: track this contact in the Asciiverse outreach CLAUDE.md
-alongside the other developer/rights-holder contacts.)
 
 ## What exists (first playable cut, 2026-10-03)
 
